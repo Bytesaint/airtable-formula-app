@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Airtable AI Formula Builder — Privacy Policy</title>
+  <style>
+    body{font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;line-height:1.6;color:#0f172a;background:#f8fafc;padding:40px;}
+    .container{max-width:900px;margin:0 auto;background:white;padding:32px;border-radius:12px;box-shadow:0 6px 24px rgba(15,23,42,0.08);}
+    h1{margin-top:0;font-size:28px;color:#0b1220;}
+    h2{font-size:18px;margin-top:24px;color:#0b1220;}
+    p, li{color:#334155;}
+    ul{margin:8px 0 12px 20px;}
+    .muted{color:#64748b;font-size:14px;}
+    .footer{margin-top:28px;font-size:13px;color:#475569;}
+    a{color:#0ea5a4;}
+    code{background:#f1f5f9;padding:2px 6px;border-radius:6px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy — Airtable AI Formula Builder</h1>
+    <p class="muted">Last updated: <strong>August 30, 2025</strong></p>
+
+    <p>
+      Airtable AI Formula Builder ("we", "our", or "the Extension") helps users generate Airtable formulas from plain-language prompts.
+      This Privacy Policy explains what information the Extension accesses, how that information is used, and your choices.
+    </p>
+
+    <h2>Data We Collect</h2>
+    <ul>
+      <li><strong>Extension state (local):</strong> usage count, unlock status, and license key (if provided). Stored in <code>chrome.storage.sync</code>.</li>
+      <li><strong>User-provided prompts:</strong> The natural-language text you enter to produce a formula. These prompts are sent to the AI service (OpenRouter) for processing.</li>
+      <li><strong>API interactions:</strong> Requests to OpenRouter (AI) and Gumroad (license verification). We do not store payment information; payments are handled by Gumroad.</li>
+    </ul>
+
+    <h2>What We <em>Do Not</em> Collect</h2>
+    <ul>
+      <li>Personal identifiers such as name, address, phone number (unless you voluntarily provide them via support email).</li>
+      <li>Authentication credentials, credit card numbers, or payment details (we use Gumroad for payments).</li>
+      <li>Health, location, web browsing history, or private messages.</li>
+    </ul>
+
+    <h2>How We Use Data</h2>
+    <ul>
+      <li>Send the prompt to OpenRouter (AI model) to generate an Airtable formula and return the response to your browser.</li>
+      <li>Verify license keys via Gumroad API when you paste a license key into the extension.</li>
+      <li>Store simple state in <code>chrome.storage.sync</code> so the extension can remember trial/use/unlock status across sessions.</li>
+    </ul>
+
+    <h2>Third-Party Services</h2>
+    <p>We use the following third-party services:</p>
+    <ul>
+      <li><strong>OpenRouter</strong> — processes prompts and returns generated formulas.</li>
+      <li><strong>Gumroad</strong> — handles purchases and license verification. No payment data is processed or stored by the extension.</li>
+    </ul>
+
+    <h2>Data Sharing & Transfers</h2>
+    <p>We do not sell or transfer personal data to third parties for advertising or other unrelated purposes. We only send prompts to OpenRouter and license keys to Gumroad as required for functionality.</p>
+
+    <h2>Security</h2>
+    <p>We take reasonable steps to protect data in transit (HTTPS) and limit storage to minimal data necessary for functionality. However, no method of transmission or storage is completely secure.</p>
+
+    <h2>Retention</h2>
+    <p>Local state (usage count, unlock status, license key) is stored until you uninstall the extension or clear browser storage. We do not retain prompts long-term in the extension itself. Any logs or telemetry (if added later) will be disclosed in an update to this policy.</p>
+
+    <h2>Your Rights & Choices</h2>
+    <ul>
+      <li>You can uninstall the extension at any time to remove local data.</li>
+      <li>If you provide an email or contact us, you can request access to or deletion of any information you provided directly.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>The Extension is not intended for children under 13. We do not knowingly collect information from children under 13.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>We may update this policy. The “Last updated” date at the top indicates when changes were last made. Significant changes will be posted here.</p>
+
+    <div class="footer">
+      <p>Contact: <a href="mailto:benniemaruinc@gmail.com">benniemaruinc@gmail.com</a></p>
+      <p>Developer: StealthWeb Studios — <a href="https://swsdevs.co" target="_blank" rel="noopener">swsdevs.co</a></p>
+    </div>
+  </div>
+</body>
+</html>
